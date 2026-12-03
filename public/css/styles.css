@@ -763,7 +763,7 @@ img {
   }
 
    .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 32px;
   }
 }
@@ -775,7 +775,7 @@ img {
   }
 
     .hero-inner {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 32px;
   }
 
@@ -805,6 +805,10 @@ img {
 
   .feature-row--reverse .feature-media {
     order: 0;
+  }
+
+  .playbook-grid {
+    grid-template-columns: 1fr;
   }
 
   .card-grid {

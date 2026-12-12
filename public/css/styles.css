@@ -15,14 +15,14 @@
 
 @font-face {
   font-family: "Inter";
-  src: url("/fonts/Inter_18pt-Regular.ttf") format("truetype");
+  src: url("inter-v20-latin-regular.woff2") format("truetype");
   font-style: normal;
   font-weight: 400;
 }
 
 @font-face {
   font-family: "Inter";
-  src: url("/fonts/Inter_18pt-Bold.ttf") format("truetype");
+  src: url("inter-v20-latin-700.woff2") format("truetype");
   font-style: normal;
   font-weight: 700;
 }
@@ -821,9 +821,7 @@ img {
     order: 0;
   }
 
-  .playbook-grid {
-    grid-template-columns: 1fr;
-  }
+ 
 
   .card-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -844,9 +842,7 @@ img {
     font-size: 34px;
   }
 
-  .playbook-grid {
-    grid-template-columns: 1fr;
-  }
+
 
   .card-grid {
     grid-template-columns: 1fr;

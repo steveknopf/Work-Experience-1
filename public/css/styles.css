@@ -13,6 +13,20 @@
   --radius: 14px;
 }
 
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-v20-latin-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../fonts/inter-v20-latin-700.woff2") format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+
+
 *,
 *::before,
 *::after {
@@ -404,10 +418,9 @@ img {
 }
 
 /* Playbook */
-
 .playbook-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
   gap: 28px;
 }
 
@@ -807,6 +820,7 @@ img {
     order: 0;
   }
 
+ 
   .playbook-grid {
     grid-template-columns: 1fr;
   }
@@ -829,6 +843,7 @@ img {
   h1 {
     font-size: 34px;
   }
+
 
   .playbook-grid {
     grid-template-columns: 1fr;
